@@ -1,0 +1,6 @@
+@Config_WEBAPI_DAY9_HostAddress = http://localhost:5223
+
+GET {{Config_WEBAPI_DAY9_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
